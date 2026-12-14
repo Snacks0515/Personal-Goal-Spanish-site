@@ -4,10 +4,13 @@ h1 {
 
 body.index {
         color: #ffffff;
-        padding: 1rem;
+        width: 80%;
+        max-width: 1280px;
+        margin: 0 auto;
+        text-align: center;
 }
 
-:root{
+/*:root{
       --bg:#0f1115;
     }
 
@@ -16,6 +19,19 @@ body.index {
         radial-gradient(circle at top left, rgba(0, 255, 55, 0.3), transparent 30%),
         radial-gradient(circle at bottom right, rgba(0, 238, 255, 0.3), transparent 30%),
         var(--bg);
+        background-repeat: no-repeat;
+        background-size: cover;
+}*/
+
+:root{
+      --bg:#0f1115;
+    }
+
+    body.index{
+      background:
+        linear-gradient(135deg, rgb(95, 82, 82) 80%, rgb(74, 74, 134, 1) 10%)
+        var(--bg);
+        background-blend-mode:luminosity;
         background-repeat: no-repeat;
         background-size: cover;
 }
@@ -93,4 +109,11 @@ body.goodbyes {
         var(--bg);
         background-repeat: no-repeat;
         background-size: cover;
+}
+
+/*below is the css for the simple-questions page*/
+.squestions {
+  height: 100%;
+  background: linear-gradient(135deg, red, blue);
+  background-repeat: no-repeat;
 }
