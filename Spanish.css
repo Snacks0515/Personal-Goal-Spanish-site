@@ -1,44 +1,32 @@
 h1 {
-        text-align: center;
-    }
+  text-align: center;
+}
 
 body.index {
-        color: #ffffff;
-        width: 80%;
-        max-width: 1280px;
-        margin: 0 auto;
-        text-align: center;
+  color: #ffffff;
+  width: 80%;
+  max-width: 1280px;
+  margin: 0 auto;
+  text-align: center;
 }
 
-/*:root{
-      --bg:#0f1115;
-    }
-
-    body.index{
-      background:
-        radial-gradient(circle at top left, rgba(0, 255, 55, 0.3), transparent 30%),
-        radial-gradient(circle at bottom right, rgba(0, 238, 255, 0.3), transparent 30%),
-        var(--bg);
-        background-repeat: no-repeat;
-        background-size: cover;
-}*/
-
-:root{
-      --bg:#0f1115;
-    }
-
-    body.index{
-      background:
-        linear-gradient(135deg, rgb(95, 82, 82) 80%, rgb(74, 74, 134, 1) 10%)
-        var(--bg);
-        background-blend-mode:luminosity;
-        background-repeat: no-repeat;
-        background-size: cover;
+:root {
+  --bg: #0f1115;
 }
+
+body.index {
+  background:
+    radial-gradient(circle at top left, rgba(0, 255, 55, 0.3), transparent 30%),
+    radial-gradient(circle at bottom right, rgba(0, 238, 255, 0.3), transparent 30%),
+    var(--bg);
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+
 
 h1 {
-    font-size: 72px;
-    background-image: linear-gradient(to right, #ffffff, #00d5ff, #00ff04);
+  font-size: 72px;
+  background-image: linear-gradient(to right, #ffffff, #00d5ff, #00ff04);
   -webkit-background-clip: text;
   background-clip: text;
   color: transparent;
@@ -68,17 +56,17 @@ body.greetings {
   color: #ffffff;
 }
 
-:root{
-      --bg:#0f1115;
-    }
+:root {
+  --bg: #0f1115;
+}
 
-    body.greetings{
-      background:
-        radial-gradient(circle at bottom left, rgba(179, 195, 182, 0.3), transparent 30%),
-        radial-gradient(circle at right, rgba(0, 238, 255, 0.3), transparent 30%),
-        var(--bg);
-        background-repeat: no-repeat;
-        background-size: cover;
+body.greetings {
+  background:
+    radial-gradient(circle at bottom left, rgba(179, 195, 182, 0.3), transparent 30%),
+    radial-gradient(circle at right, rgba(0, 238, 255, 0.3), transparent 30%),
+    var(--bg);
+  background-repeat: no-repeat;
+  background-size: cover;
 }
 
 table {
@@ -98,22 +86,33 @@ body.goodbyes {
   color: #ffffff;
 }
 
-:root{
-      --bg:#0f1115;
-    }
+:root {
+  --bg: #0f1115;
+}
 
-    body.goodbyes{
-      background:
-        radial-gradient(circle at bottom left, rgba(179, 195, 182, 0.3), transparent 30%),
-        radial-gradient(circle at right, rgba(0, 238, 255, 0.3), transparent 30%),
-        var(--bg);
-        background-repeat: no-repeat;
-        background-size: cover;
+body.goodbyes {
+  background:
+    radial-gradient(circle at bottom left, rgba(179, 195, 182, 0.3), transparent 30%),
+    radial-gradient(circle at right, rgba(0, 238, 255, 0.3), transparent 30%),
+    var(--bg);
+  background-repeat: no-repeat;
+  background-size: cover;
 }
 
 /*below is the css for the simple-questions page*/
-.squestions {
-  height: 100%;
-  background: linear-gradient(135deg, red, blue);
+:root {
+  --bg: #0f1115;
+}
+
+body.squestions {
+  background:
+    radial-gradient(circle at top left, rgba(179, 195, 182, 0.3), transparent 30%),
+    radial-gradient(circle at right, rgba(0, 238, 255, 0.3), transparent 30%),
+    var(--bg);
   background-repeat: no-repeat;
+  background-size: cover;
+}
+
+body.squestions {
+  color: white;
 }
